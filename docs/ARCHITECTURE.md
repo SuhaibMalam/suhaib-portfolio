@@ -10,14 +10,17 @@
 ## Layout
 ```
 src/app/layout.tsx     root layout: fonts (next/font), site-wide metadata
-src/app/page.tsx       homepage (Phase 4 placeholder)
+src/app/page.tsx       homepage; sections inline (each appears once)
 src/app/globals.css    Notebook design tokens (@theme) and base styles
 src/data/*.ts          typed content: profile, projects, experience (+education), skills
 src/lib/site.ts        absolute site URL for metadata
 tests/                 Playwright specs
 public/images/projects own screenshots
+src/components/layout/Header.tsx, MobileMenu.tsx (the only Client Component)
+src/components/projects/ProjectFeature.tsx   Figma "ProjectInfo" + Figure, alternating rows
+src/components/ui/Figure.tsx (Figma "Figure (Tilt)" + "Tape"), Note.tsx (Figma "Note")
 ```
-`src/components/*` folders get created in Phase 5 when the first component exists.
+Icons are two inline SVGs in MobileMenu; add lucide-react when more icons are needed.
 
 ## Design tokens
 Defined once in `globals.css` under `@theme`. Tailwind turns each `--color-*` into utilities (`bg-paper`, `text-pen`, `text-ink-muted`), and `--font-*` into `font-sans`, `font-serif`, `font-hand`. Custom utilities: `ruled` (notebook lines) and `highlight` (marker behind text).

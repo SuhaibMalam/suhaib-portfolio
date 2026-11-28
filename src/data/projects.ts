@@ -4,6 +4,8 @@
 export type Screenshot = {
   src: string;
   alt: string;
+  width: number;
+  height: number;
 };
 
 export type Project = {
@@ -33,10 +35,10 @@ export const projects: Project[] = [
     demo: "https://recipe-tracker-azure.vercel.app",
     demoNote: "The first load can be slow.",
     screenshots: [
-      { src: "/images/projects/recipe-tracker/dashboard.png", alt: "Recipe Tracker dashboard" },
-      { src: "/images/projects/recipe-tracker/recipe.png", alt: "Recipe Tracker recipe page" },
-      { src: "/images/projects/recipe-tracker/log.png", alt: "Recipe Tracker food log" },
-      { src: "/images/projects/recipe-tracker/login.png", alt: "Recipe Tracker sign-in page" },
+      { src: "/images/projects/recipe-tracker/dashboard.png", alt: "Recipe Tracker dashboard showing today's calories against a daily goal, protein, carbs and fat, and a 7-day calorie chart", width: 1360, height: 860 },
+      { src: "/images/projects/recipe-tracker/recipe.png", alt: "Recipe Tracker recipe page", width: 1360, height: 860 },
+      { src: "/images/projects/recipe-tracker/log.png", alt: "Recipe Tracker food log", width: 1360, height: 860 },
+      { src: "/images/projects/recipe-tracker/login.png", alt: "Recipe Tracker sign-in page", width: 1360, height: 860 },
     ],
     prominence: "featured",
   },
@@ -50,10 +52,10 @@ export const projects: Project[] = [
     demo: "https://library-management-tau-one.vercel.app",
     demoNote: "The free-tier API sleeps when idle, so the first sign-in can take up to a minute.",
     screenshots: [
-      { src: "/images/projects/library/overview.png", alt: "Library Management overview page" },
-      { src: "/images/projects/library/catalogue.png", alt: "Library Management catalogue" },
-      { src: "/images/projects/library/book-detail.png", alt: "Library Management book detail page" },
-      { src: "/images/projects/library/login.png", alt: "Library Management sign-in page" },
+      { src: "/images/projects/library/overview.png", alt: "Library Management librarian overview with title, shelf, member and overdue counts, a loans-per-week chart and the most borrowed books", width: 1600, height: 915 },
+      { src: "/images/projects/library/catalogue.png", alt: "Library Management catalogue", width: 1600, height: 915 },
+      { src: "/images/projects/library/book-detail.png", alt: "Library Management book detail page", width: 1600, height: 915 },
+      { src: "/images/projects/library/login.png", alt: "Library Management sign-in page", width: 1600, height: 915 },
     ],
     prominence: "selected",
   },

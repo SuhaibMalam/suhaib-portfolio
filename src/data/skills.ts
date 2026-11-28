@@ -22,7 +22,7 @@ export const skills: SkillGroup[] = [
   },
   {
     label: "Backend",
-    items: ["Node.js", "REST API development", "JWT authentication", "Bcrypt", "Sequelize ORM", "Prisma"],
+    items: ["Node.js", "Express.js", "REST API development", "JWT authentication", "Bcrypt", "Sequelize ORM", "Prisma"],
   },
   { label: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB", "SQLite"] },
   { label: "Tools and platforms", items: ["Git", "GitHub", "Vercel", "Render"] },
