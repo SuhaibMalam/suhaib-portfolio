@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio design directions (preview, not production)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,sans-serif;background:#888;color:#111}
+.jump{position:sticky;top:0;z-index:9;display:flex;gap:8px;padding:10px 16px;background:#222;color:#fff;font-size:13px}
+.jump a{color:#fff;text-decoration:none;padding:6px 12px;border:1px solid #666}
+.jump a:hover{background:#fff;color:#000}
+.dir{background:var(--bg);color:var(--ink);padding:0 0 64px;margin-bottom:48px;--line:color-mix(in srgb,var(--ink) 18%,transparent);--mute:color-mix(in srgb,var(--ink) 62%,transparent)}
+.label{padding:8px 24px;font:500 12px Inter;letter-spacing:.04em;background:#000;color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding:0 32px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav .links{display:flex;gap:28px;color:var(--mute)}
+nav b{font-weight:600}
+.hero{padding:88px 0 72px}
+.hero h1{font-size:clamp(56px,9vw,104px);line-height:.95;font-weight:400;letter-spacing:-.01em}
+.hero p{margin-top:24px;font-size:20px;max-width:560px;color:var(--mute);line-height:1.5}
+.btns{display:flex;gap:12px;margin-top:32px}
+.btn{padding:12px 20px;font:500 14px Inter;text-decoration:none;background:var(--acc);color:var(--on)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.sec{padding-top:56px;border-top:1px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:20px}
+.feat{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
+.feat h2{font-size:40px;line-height:1.05;font-weight:400}
+.feat p{margin:16px 0;color:var(--mute);line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+.tags span{font-size:12px;padding:4px 10px;border:1px solid var(--line)}
+.shot{background:var(--panel);padding:20px}
+.shot img{width:100%;display:block;border:1px solid var(--line)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:56px}
+.row2 h3{font-size:24px;font-weight:400;margin:14px 0 6px}
+.row2 p{font-size:14px;color:var(--mute);line-height:1.5}
+a.lnk{color:var(--acc);font-size:14px;font-weight:500}
+@media(max-width:800px){.feat,.row2{grid-template-columns:1fr}.nav .links{display:none}}
+
+#A{--bg:#0E0F11;--ink:#ECE8E1;--acc:#E8A33D;--on:#0E0F11;--panel:#17181B}
+#A h1,#A h2,#A h3{font-family:'Instrument Serif',serif}
+#B{--bg:#F8F5EE;--ink:#14130F;--acc:#2A47D6;--on:#F8F5EE;--panel:#EEE9DC}
+#B h1,#B h2,#B h3{font-family:'Instrument Serif',serif}
+#C{--bg:#0B1020;--ink:#D7DEEE;--acc:#5EEAD4;--on:#0B1020;--panel:#121A30;font-family:'JetBrains Mono',monospace}
+#C h1,#C h2,#C h3,#C .btn,#C nav{font-family:'JetBrains Mono',monospace}
+#C .hero h1{font-size:clamp(36px,6vw,64px);font-weight:500}
+#C .tags span{font-family:'JetBrains Mono';color:var(--acc);border-color:var(--acc)}
+#C .shot{border:1px solid var(--line)}
+#D{--bg:#F2F2EE;--ink:#111;--acc:#FF4D2E;--on:#111;--panel:#E4E4DE}
+#D h1,#D h2,#D h3{font-family:'Space Grotesk',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.03em}
+#D .hero h1{font-size:clamp(64px,13vw,150px);line-height:.85}
+#D .btn{border:2px solid #111}
+#D .shot{background:var(--acc);padding:28px}
+#D .shot img{border:2px solid #111}
+#D .sec{border-top:3px solid #111}
+</style>
+</head>
+<body>
+<div class="jump"><span>Jump to:</span><a href="#A">A Editorial Dark</a><a href="#B">B Editorial Light</a><a href="#C">C Technical</a><a href="#D">D Experimental</a></div>
+
+<section class="dir" id="A"><div class="label">A. EDITORIAL DARK</div><div class="wrap">
+<nav><b>Suhaib Malam</b><div class="links"><span>Work</span><span>Experience</span><span>About</span><span>Contact</span></div></nav>
+<div class="hero"><h1>Suhaib<br>Malam</h1><p>Full-Stack JavaScript Developer building web apps with React, Next.js and Node.js. Based in Surat, India.</p>
+<div class="btns"><a class="btn" href="#">View projects</a><a class="btn o" href="#">Contact</a></div></div>
+<div class="sec"><div class="eyebrow">Featured project</div><div class="feat"><div>
+<h2>Recipe &amp; Nutrition Tracker</h2>
+<p>Save the recipes you cook, log what you eat, and see what your week adds up to. Email and password auth, per-user data and a calorie dashboard.</p>
+<div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Better Auth</span><span>Tailwind CSS</span></div>
+<a class="lnk" href="https://recipe-tracker-azure.vercel.app">Live demo</a> &nbsp; <a class="lnk" href="https://github.com/SuhaibMalam/recipe-tracker">Repository</a></div>
+<div class="shot"><img src="../../public/images/projects/recipe-tracker/dashboard.png" alt="Recipe Tracker dashboard"></div></div></div>
+<div class="row2"><div><div class="shot"><img src="../../public/images/projects/library/overview.png" alt="Library Management overview"></div>
+<h3>Library Management System</h3><p>React, Node.js, MySQL, Sequelize, JWT. Roles for admins, librarians and members.</p></div>
+<div><div class="shot"><img src="../../public/images/projects/recipe-tracker/log.png" alt="Recipe Tracker food log"></div>
+<h3>Food log and daily totals</h3><p>Detail from the Recipe Tracker: log a recipe in one tap and see the day add up.</p></div></div>
+</div></section><section class="dir" id="B"><div class="label">B. EDITORIAL LIGHT (recommended, adjusted)</div><div class="wrap">
+<nav><b>Suhaib Malam</b><div class="links"><span>Work</span><span>Experience</span><span>About</span><span>Contact</span></div></nav>
+<div class="hero"><h1>Suhaib<br>Malam</h1><p>Full-Stack JavaScript Developer building web apps with React, Next.js and Node.js. Based in Surat, India.</p>
+<div class="btns"><a class="btn" href="#">View projects</a><a class="btn o" href="#">Contact</a></div></div>
+<div class="sec"><div class="eyebrow">Featured project</div><div class="feat"><div>
+<h2>Recipe &amp; Nutrition Tracker</h2>
+<p>Save the recipes you cook, log what you eat, and see what your week adds up to. Email and password auth, per-user data and a calorie dashboard.</p>
+<div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Better Auth</span><span>Tailwind CSS</span></div>
+<a class="lnk" href="https://recipe-tracker-azure.vercel.app">Live demo</a> &nbsp; <a class="lnk" href="https://github.com/SuhaibMalam/recipe-tracker">Repository</a></div>
+<div class="shot"><img src="../../public/images/projects/recipe-tracker/dashboard.png" alt="Recipe Tracker dashboard"></div></div></div>
+<div class="row2"><div><div class="shot"><img src="../../public/images/projects/library/overview.png" alt="Library Management overview"></div>
+<h3>Library Management System</h3><p>React, Node.js, MySQL, Sequelize, JWT. Roles for admins, librarians and members.</p></div>
+<div><div class="shot"><img src="../../public/images/projects/recipe-tracker/log.png" alt="Recipe Tracker food log"></div>
+<h3>Food log and daily totals</h3><p>Detail from the Recipe Tracker: log a recipe in one tap and see the day add up.</p></div></div>
+</div></section><section class="dir" id="C"><div class="label">C. TECHNICAL / INTERACTIVE</div><div class="wrap">
+<nav><b>Suhaib Malam</b><div class="links"><span>Work</span><span>Experience</span><span>About</span><span>Contact</span></div></nav>
+<div class="hero"><h1>&gt; suhaib_malam<span style="color:var(--acc)">_</span></h1><p>Full-Stack JavaScript Developer building web apps with React, Next.js and Node.js. Based in Surat, India.</p>
+<div class="btns"><a class="btn" href="#">View projects</a><a class="btn o" href="#">Contact</a></div></div>
+<div class="sec"><div class="eyebrow">Featured project</div><div class="feat"><div>
+<h2>Recipe &amp; Nutrition Tracker</h2>
+<p>Save the recipes you cook, log what you eat, and see what your week adds up to. Email and password auth, per-user data and a calorie dashboard.</p>
+<div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Better Auth</span><span>Tailwind CSS</span></div>
+<a class="lnk" href="https://recipe-tracker-azure.vercel.app">Live demo</a> &nbsp; <a class="lnk" href="https://github.com/SuhaibMalam/recipe-tracker">Repository</a></div>
+<div class="shot"><img src="../../public/images/projects/recipe-tracker/dashboard.png" alt="Recipe Tracker dashboard"></div></div></div>
+<div class="row2"><div><div class="shot"><img src="../../public/images/projects/library/overview.png" alt="Library Management overview"></div>
+<h3>Library Management System</h3><p>React, Node.js, MySQL, Sequelize, JWT. Roles for admins, librarians and members.</p></div>
+<div><div class="shot"><img src="../../public/images/projects/recipe-tracker/log.png" alt="Recipe Tracker food log"></div>
+<h3>Food log and daily totals</h3><p>Detail from the Recipe Tracker: log a recipe in one tap and see the day add up.</p></div></div>
+</div></section><section class="dir" id="D"><div class="label">D. EXPERIMENTAL / MODERN</div><div class="wrap">
+<nav><b>Suhaib Malam</b><div class="links"><span>Work</span><span>Experience</span><span>About</span><span>Contact</span></div></nav>
+<div class="hero"><h1>Suhaib<br>Malam</h1><p>Full-Stack JavaScript Developer building web apps with React, Next.js and Node.js. Based in Surat, India.</p>
+<div class="btns"><a class="btn" href="#">View projects</a><a class="btn o" href="#">Contact</a></div></div>
+<div class="sec"><div class="eyebrow">Featured project</div><div class="feat"><div>
+<h2>Recipe &amp; Nutrition Tracker</h2>
+<p>Save the recipes you cook, log what you eat, and see what your week adds up to. Email and password auth, per-user data and a calorie dashboard.</p>
+<div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Better Auth</span><span>Tailwind CSS</span></div>
+<a class="lnk" href="https://recipe-tracker-azure.vercel.app">Live demo</a> &nbsp; <a class="lnk" href="https://github.com/SuhaibMalam/recipe-tracker">Repository</a></div>
+<div class="shot"><img src="../../public/images/projects/recipe-tracker/dashboard.png" alt="Recipe Tracker dashboard"></div></div></div>
+<div class="row2"><div><div class="shot"><img src="../../public/images/projects/library/overview.png" alt="Library Management overview"></div>
+<h3>Library Management System</h3><p>React, Node.js, MySQL, Sequelize, JWT. Roles for admins, librarians and members.</p></div>
+<div><div class="shot"><img src="../../public/images/projects/recipe-tracker/log.png" alt="Recipe Tracker food log"></div>
+<h3>Food log and daily totals</h3><p>Detail from the Recipe Tracker: log a recipe in one tap and see the day add up.</p></div></div>
+</div></section>
+</body>
+</html>
