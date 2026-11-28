@@ -9,35 +9,45 @@ type ProjectFeatureProps = {
   priority?: boolean;
 };
 
-// Figma component "ProjectInfo" next to a taped "Figure". Rows alternate sides on desktop;
-// on mobile the screenshot always comes first.
+// Figma "Project info" next to a taped "Figure".
+// Desktop (lg+): screenshot 560 / text 440 with a 72px gap, alternating sides.
+// Tablet and mobile: one column, screenshot first.
 export function ProjectFeature({ project, flip = false, priority }: ProjectFeatureProps) {
   const shot = project.screenshots[0];
 
   return (
     <article
-      className={`grid items-start gap-10 md:gap-14 ${flip ? "md:grid-cols-[2fr_3fr]" : "md:grid-cols-[3fr_2fr]"}`}
+      className={`grid max-w-268 items-start gap-8 lg:gap-x-18 ${flip ? "lg:grid-cols-[44fr_56fr]" : "lg:grid-cols-[56fr_44fr]"}`}
     >
       {shot && (
-        <div className={flip ? "md:order-2" : undefined}>
+        <div className={flip ? "lg:order-2" : undefined}>
           <Figure
             shot={shot}
             tilt={flip ? 1 : -1.2}
             tapeAt={flip ? 12 : 36}
             tapeTilt={flip ? 4 : -3}
             priority={priority}
-            sizes="(min-width: 768px) 60vw, 100vw"
+            sizes="(min-width: 1024px) 560px, 100vw"
           />
         </div>
       )}
       <div>
-        <h3 className="font-serif text-4xl leading-[1.05] md:text-[44px]">{project.title}</h3>
+        <h3 className="font-serif text-[30px] leading-[1.08] md:text-4xl lg:text-[44px] lg:leading-[1.05]">
+          {project.title}
+        </h3>
         <p className="mt-4 text-lg leading-relaxed">{project.tagline}</p>
-        {project.note && <Note className="mt-3 max-w-75 -rotate-[1.5deg]">{project.note}</Note>}
-        <p className="mt-5 text-sm leading-relaxed text-ink-muted">{project.stack.join(" · ")}</p>
-        <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
-          {project.demo && <a href={project.demo}>Live demo</a>}
-          <a href={project.repo}>Source on GitHub</a>
+        {project.note && <Note className="mt-4">{project.note}</Note>}
+        <p className="mt-5 text-sm leading-relaxed text-ink-muted">{project.stack.join(", ")}</p>
+        <p className="mt-4">
+          {project.demo && (
+            <>
+              <a href={project.demo}>Live demo</a>
+              <span aria-hidden="true" className="text-pen">
+                {" · "}
+              </span>
+            </>
+          )}
+          <a href={project.repo}>Source</a>
         </p>
         {project.demoNote && <p className="mt-2 text-sm text-ink-muted">{project.demoNote}</p>}
       </div>

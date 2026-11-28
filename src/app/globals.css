@@ -1,22 +1,20 @@
 @import "tailwindcss";
 
 /*
- * Notebook design tokens (docs/DESIGN_DECISIONS.md, round 2, board 4).
- * Values taken from the approved Notebook preview. Cross-check against the
- * Figma variables (Primitives / Color / Spacing) when the MCP limit resets.
- * Light only: the direction is a paper notebook, so there is no dark theme.
+ * Notebook design tokens. Source: Figma "00 Foundations" (docs/figma/README.md).
+ * Figma variable name in brackets. Light only: no dark theme in the design.
  */
 @theme {
-  --color-paper: #f6f1e4;
-  --color-card: #fffdf6;
-  --color-ink: #2b2a33;
-  --color-ink-muted: #4b4958;
-  --color-pen: #2b4c9b;
-  --color-pen-dark: #16306e;
-  --color-marker: #f5d84a;
-  --color-tape: rgb(245 216 74 / 0.65);
-  --color-rule: rgb(43 76 155 / 0.12);
-  --color-line: rgb(43 42 51 / 0.18);
+  --color-paper: #f6f1e4; /* bg/page */
+  --color-card: #fffdf6; /* bg/card */
+  --color-ink: #2b2a33; /* text/primary */
+  --color-ink-muted: #4b4958; /* text/secondary */
+  --color-pen: #2b4c9b; /* text/accent */
+  --color-pen-dark: #16306e; /* text/accent-hover */
+  --color-marker: #f5d84a; /* accent/marker */
+  --color-tape: #f5e080; /* accent/tape */
+  --color-line: #d2cec4; /* border/default */
+  --color-rule: #dddddb; /* border/rule */
 
   --shadow-print: 0 0 0 1px var(--color-line), 0 14px 24px -10px rgb(43 42 51 / 0.35);
 }
@@ -37,6 +35,7 @@
 
   a {
     color: var(--color-pen);
+    text-decoration-line: underline;
     text-underline-offset: 3px;
   }
 
@@ -50,12 +49,9 @@
   }
 }
 
-/* Ruled notebook paper: one faint blue line every 36px. */
-@utility ruled {
-  background-image: repeating-linear-gradient(transparent 0 35px, var(--color-rule) 35px 36px);
-}
-
-/* Marker highlight behind a phrase. */
+/* Marker highlight behind a phrase. The band matches Figma (about 1em tall); the
+   percentages are of the font's content area, so it scales with the font size. */
 @utility highlight {
-  background: linear-gradient(transparent 58%, var(--color-marker) 58% 92%, transparent 92%);
+  background: linear-gradient(transparent 10%, var(--color-marker) 10% 84%, transparent 84%);
+  box-decoration-break: clone;
 }

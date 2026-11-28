@@ -164,7 +164,7 @@ I work in two places. Tell me clearly when it is time to switch, and prepare the
 ## 12. Current status (update in PROJECT_STATE.md as work progresses)
 - Phases 0 to 3 are **done**. Phase 4 done. Phase 5 (homepage) built and tested, awaiting review. Work is now in Stage 2 (VS Code terminal).
 - Decisions (Suhaib, 2026-11-28): Office Meeting project INCLUDED at lowest prominence; phone number SHOWN publicly; phase-by-phase workflow; design direction **Notebook** (docs/DESIGN_DECISIONS.md) approved.
-- Figma (approved): https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul . Starter plan = 3 pages, so pages are 00 Foundations + Components, 01 Desktop + Responsive, 02 Explorations + Prototype.
+- Figma (approved): https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul . **Offline copy: `docs/figma/README.md` + `docs/figma/frames/` (exact colours, type sizes, measured layout). Use it when the Figma MCP is unavailable.** Starter plan = 3 pages, so pages are 00 Foundations + Components, 01 Desktop + Responsive, 02 Explorations + Prototype.
 - Repo: https://github.com/SuhaibMalam/suhaib-portfolio (public). Verified content: docs/CONTENT_INVENTORY.md.
 - Both projects are plain JavaScript (not TypeScript). Do not list TypeScript as a skill until this portfolio is built.
 - Connectors: Figma connected but hit the Starter-plan MCP call limit on 2026-11-28 (fallback: approved Notebook preview, PNG exports). Vercel not connected (needed at Phase 11). Terminal plugins installed: frontend-design, figma, playwright, code-review, superpowers.

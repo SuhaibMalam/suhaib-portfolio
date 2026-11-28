@@ -13,14 +13,14 @@ export default function Home() {
   const past = projects.filter((p) => p.prominence === "past");
 
   return (
-    <div id="top" className="relative mx-auto max-w-280 px-6 md:px-12">
+    <div id="top" className="relative mx-auto max-w-320 px-6 md:px-12">
       <Header />
 
       <main id="main">
         {/* Hero */}
-        <section className="max-w-215 pt-12 pb-6 md:pt-18">
-          <h1 className="font-serif text-[44px] leading-[1.05] tracking-[-0.01em] text-balance sm:text-6xl md:text-[84px] md:leading-[1.02]">
-            Hello, I&apos;m Suhaib. I make <span className="highlight">full-stack JavaScript</span> apps.
+        <section className="max-w-250 pt-12 pb-6 md:pt-16 lg:pt-18">
+          <h1 className="font-serif text-4xl leading-[1.05] tracking-[-0.01em] md:text-6xl lg:text-[84px] lg:leading-[1.02]">
+            Hello, I&apos;m Suhaib. I make <span className="highlight whitespace-nowrap">full-stack JavaScript</span> apps.
           </h1>
           <p className="mt-7 max-w-160 text-lg leading-relaxed text-pretty md:text-[21px]">
             I&apos;m based in Surat, India. React and Next.js on the front, Node.js behind. This is a page of notes on
@@ -30,9 +30,10 @@ export default function Home() {
 
         {/* Work */}
         <section id="work" aria-labelledby="work-title" className="scroll-mt-6 pt-18 md:pt-24">
-          <Note as="h2" id="work-title" className="mb-10">
-            selected work
-          </Note>
+          {/* Not shown in the Figma design; kept for screen readers so the section has a heading. */}
+          <h2 id="work-title" className="sr-only">
+            Selected work
+          </h2>
           <div className="space-y-24">
             <ProjectFeature project={featured} priority />
             {rest.map((p, i) => (
@@ -56,7 +57,7 @@ export default function Home() {
         <section
           id="experience"
           aria-labelledby="experience-title"
-          className="mt-24 max-w-190 scroll-mt-6 bg-card px-6 py-7 shadow-[0_0_0_1px_var(--color-line)] md:px-8"
+          className="mt-24 max-w-190 scroll-mt-6 border border-line bg-card px-6 py-7 md:px-8"
         >
           <Note as="h2" id="experience-title">
             before these
@@ -66,16 +67,9 @@ export default function Home() {
               <h3 className="mt-1 font-serif text-[26px] leading-tight md:text-3xl">
                 {job.role}, {job.company}
               </h3>
-              <p className="mt-1 text-sm text-ink-muted">
-                {job.start} to {job.end}
+              <p className="mt-2 text-[17px] leading-relaxed">
+                {job.start} to {job.end}. {job.summary}
               </p>
-              <p className="mt-4 text-[17px] leading-relaxed">{job.summary}</p>
-              <ul className="mt-3 list-disc space-y-1 pl-5 leading-relaxed marker:text-pen">
-                {job.points.map((pt) => (
-                  <li key={pt}>{pt}</li>
-                ))}
-              </ul>
-              <p className="mt-4 text-sm text-ink-muted">Also used: {job.alsoUsed.join(", ")}</p>
             </div>
           ))}
         </section>
@@ -129,18 +123,21 @@ export default function Home() {
 
         {/* Contact */}
         <section id="contact" aria-labelledby="contact-title" className="mt-24 max-w-190 scroll-mt-6">
-          <h2 id="contact-title" className="font-serif text-[34px] leading-[1.1] text-balance md:text-[42px]">
+          <h2 id="contact-title" className="font-serif text-[28px] leading-[1.1] md:text-[42px]">
             If you&apos;re hiring for React, Next.js or Node.js, say hello.
           </h2>
-          <ul className="mt-5 space-y-1 text-lg leading-loose md:text-[19px]">
+          <ul className="mt-5 text-[19px] leading-[1.8] [&_a]:no-underline [&_a:hover]:underline">
             <li>
               <a href={`mailto:${profile.email}`}>{profile.email}</a>
             </li>
             <li>
               <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>{profile.phone}</a>
             </li>
-            <li className="flex gap-5">
+            <li>
               <a href={profile.github}>GitHub</a>
+              <span aria-hidden="true" className="text-pen">
+                {" · "}
+              </span>
               <a href={profile.linkedin}>LinkedIn</a>
             </li>
           </ul>

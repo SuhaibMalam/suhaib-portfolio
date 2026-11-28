@@ -17,7 +17,9 @@ export const experience: Experience[] = [
     company: "Differenz System",
     start: "Feb 2024",
     end: "Oct 2024",
-    summary: "Eight months on Hawes, a live mobile application, with a cross-functional Agile team.",
+    summary:
+      "Eight months on a live mobile app with an Agile team: features, authentication flows, bug fixes, Redux Toolkit and third-party REST APIs.",
+    /** Fuller list for the Phase 7 experience section. Not on the homepage (Figma shows the summary only). */
     points: [
       "Developed and maintained product features.",
       "Worked on user authentication flows, UI improvements and bug fixes.",

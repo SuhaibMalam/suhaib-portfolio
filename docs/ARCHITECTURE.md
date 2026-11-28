@@ -23,24 +23,9 @@ src/components/ui/Figure.tsx (Figma "Figure (Tilt)" + "Tape"), Note.tsx (Figma "
 Icons are two inline SVGs in MobileMenu; add lucide-react when more icons are needed.
 
 ## Design tokens
-Defined once in `globals.css` under `@theme`. Tailwind turns each `--color-*` into utilities (`bg-paper`, `text-pen`, `text-ink-muted`), and `--font-*` into `font-sans`, `font-serif`, `font-hand`. Custom utilities: `ruled` (notebook lines) and `highlight` (marker behind text).
+Defined once in `globals.css` under `@theme`, with the Figma variable name next to each value. Tailwind turns each `--color-*` into utilities (`bg-paper`, `text-pen`, `border-line`), and `--font-*` into `font-sans`, `font-serif`, `font-hand`. Custom utility: `highlight` (marker band behind text).
 
-| Token | Value | Use |
-|---|---|---|
-| paper | `#F6F1E4` | page background |
-| card | `#FFFDF6` | experience card |
-| ink | `#2B2A33` | body text |
-| ink-muted | `#4B4958` | stack lists, secondary text |
-| pen | `#2B4C9B` | links, handwritten notes, focus ring |
-| pen-dark | `#16306E` | link hover |
-| marker | `#F5D84A` | headline highlight |
-| tape | marker at 65% | tape strips on screenshots |
-| rule | pen at 12% | ruled lines |
-| line | ink at 18% | print border |
-
-Fonts: DM Serif Display (headings), DM Sans 400/500 (body), Caveat 500/600 (margin notes). All self-hosted by `next/font`.
-
-**Source:** the approved Notebook preview. The Figma variables could not be read in this session (Figma MCP Starter-plan call limit), so the values still need a cross-check against the Figma Primitives/Color/Spacing collections. Spacing uses Tailwind's default 4px scale until then.
+Full colour table, type scale and measured layout: `docs/figma/README.md`. All values were checked against the Figma Foundations export on 2026-11-28.
 
 ## Metadata
 `metadataBase` comes from `src/lib/site.ts`: Vercel's `VERCEL_PROJECT_PRODUCTION_URL` in production, `http://localhost:3000` locally. The root layout sets the title template (`%s | Suhaib Malam`), description, canonical and Open Graph. Sitemap, robots and the OG image come in Phase 10.

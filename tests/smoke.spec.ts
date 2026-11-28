@@ -27,9 +27,9 @@ test("home renders with Notebook fonts, metadata and no console errors", async (
 
 test("nav links point at sections that exist", async ({ page, isMobile }) => {
   await page.goto("/");
-  if (isMobile) await page.getByRole("button", { name: "Open menu" }).click();
+  if (isMobile) await page.getByRole("button", { name: "Menu" }).click();
   const links = page.getByRole("navigation", { name: "Main" }).getByRole("link");
-  await expect(links).toHaveCount(4);
+  await expect(links).toHaveCount(3);
   for (const href of await links.evaluateAll((els) => els.map((a) => a.getAttribute("href")))) {
     await expect(page.locator(href!)).toHaveCount(1);
   }
@@ -38,9 +38,9 @@ test("nav links point at sections that exist", async ({ page, isMobile }) => {
 test("mobile menu opens, closes on link click and on Escape", async ({ page, isMobile }) => {
   test.skip(!isMobile, "menu button is mobile only");
   await page.goto("/");
-  const button = page.getByRole("button", { name: "Open menu" });
+  const button = page.getByRole("button", { name: "Menu" });
   await button.click();
-  await expect(page.getByRole("button", { name: "Close menu" })).toHaveAttribute("aria-expanded", "true");
+  await expect(page.getByRole("button", { name: "Close" })).toHaveAttribute("aria-expanded", "true");
   await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Work" }).click();
   await expect(page.locator("#mobile-menu")).toHaveCount(0);
   await button.click();

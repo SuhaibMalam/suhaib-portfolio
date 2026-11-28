@@ -1,9 +1,10 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import type { Screenshot } from "@/data/projects";
 
 type FigureProps = {
   shot: Screenshot;
-  /** Rotation in degrees, like a print stuck in slightly crooked. */
+  /** Rotation in degrees, like a print stuck in slightly crooked. Desktop only (Figma). */
   tilt?: number;
   /** Horizontal position of the tape strip, as a % of the width. */
   tapeAt?: number;
@@ -30,8 +31,8 @@ export function Figure({ shot, tilt = 0, tapeAt = 36, tapeTilt = -3, priority, s
         height={shot.height}
         sizes={sizes}
         priority={priority}
-        className="block h-auto w-full bg-white shadow-print"
-        style={{ rotate: `${tilt}deg` }}
+        className="block h-auto w-full bg-white shadow-print lg:rotate-(--tilt)"
+        style={{ "--tilt": `${tilt}deg` } as CSSProperties}
       />
     </div>
   );

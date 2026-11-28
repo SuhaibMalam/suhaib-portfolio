@@ -5,3 +5,4 @@
 - 2026-11-28 Figma design approved by Suhaib.
 - 2026-11-28 Phase 4: Next.js 16 + TypeScript + Tailwind 4 foundation, Notebook tokens, fonts, metadata, typed data, Playwright smoke test.
 - 2026-11-28 Phase 5: homepage (header + mobile menu, hero, work, experience, skills, education, about, contact, footer), skip link, Express.js added to skills, screenshot dimensions and alt text.
+- 2026-11-28 Phase 5: homepage aligned with the Figma exports; offline design reference in docs/figma/.
