@@ -76,6 +76,19 @@ Keep B (Editorial Light) with these changes: paper background cooled slightly to
 - Dark developer portfolios are the default. Paper plus a serif headline is a deliberate departure.
 - It doesn't reuse the Recipe Tracker's terracotta and Fraunces, so the portfolio has its own identity.
 
+## Round 2: four layout directions (2026-11-28)
+
+Suhaib found round 1 generic ("looks very AI"): it was one template in four colour schemes. Round 2 changes the layout and voice, not just the palette. Private canvas: https://claude.ai/artifact/4NXHNnBiAyBPoyF9aAg8jM (owner-only until shared).
+
+| Board | Idea | Fonts | Colours |
+|---|---|---|---|
+| 1. Letter | First-person page, narrow column, screenshots as figures, no cards | Newsreader, Inter | paper `#FBF9F4`, ink `#231F1A`, green links `#1F5A4A` |
+| 2. Index | Dark table of contents, projects as numbered rows | Instrument Sans, JetBrains Mono | `#141311`, `#E9E4DA`, orange `#F2764A` |
+| 3. Poster | Oversized type, solid colour panels, hard offset shadows | Bricolage Grotesque, Inter | bone `#EFEBE3`, ink `#171512`, red `#E2411F`, blue `#2B3FD1` |
+| 4. Notebook | Taped-print screenshots, handwritten margin notes, marker highlight | DM Serif Display, DM Sans, Caveat | paper `#F6F1E4`, pen blue `#2B4C9B`, marker `#F5D84A` |
+
+All copy uses only facts from `CONTENT_INVENTORY.md`. Phone number is shown (owner decision). Not yet checked: rendering at phone width, and contrast of every text pair.
+
 ## Rules that apply to any direction
 
 - No stock or generated imagery. Only real screenshots from the projects.
