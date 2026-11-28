@@ -15,11 +15,11 @@
 
 ## Outstanding
 - Phase 1 open items: see section 8 of docs/CONTENT_INVENTORY.md (resume PDF, demo-account link, Accountibility-Pact, stale Recipe PROJECT_STATE).
-- GitHub remote `suhaib-portfolio` not created yet (needs approval, publishes content). Required before the switch to the VS Code terminal.
+- GitHub repo created and pushed (public): https://github.com/SuhaibMalam/suhaib-portfolio
 - Figma approved. Known gaps to handle in later phases: swatch grid wraps 3-wide, no hover/focus designs beyond NavLink, links in Figma are styled text (no URLs), no Case-study page designs yet (Phase 6), contrast not measured, desktop-only hover/motion not prototyped.
 - Screenshots are placeholders for later: if Suhaib redesigns either project, re-capture and replace files in public/images/projects/ and the Figma image fills.
 - Resume reminders: Recipe Tracker is completed; headline must not say ".NET Core".
 
 ## Next
-- Suhaib reviews the Figma file. After approval and a GitHub push: switch to the VS Code terminal for Phase 4 (CLAUDE.md section 11).
+- READY TO SWITCH: open this folder in VS Code, run `claude`, say "Read CLAUDE.md and PROJECT_STATE.md and continue." Start Phase 4 (Next.js + TypeScript + Tailwind foundation, tokens from the Figma variables).
 - Switch to VS Code terminal only after design direction chosen AND Figma approved (before Phase 4).

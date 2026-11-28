@@ -162,12 +162,13 @@ I work in two places. Tell me clearly when it is time to switch, and prepare the
 - Update `PROJECT_STATE.md` before every switch and at the end of every session.
 
 ## 12. Current status (update in PROJECT_STATE.md as work progresses)
-- Phase 0 has **not** started. Waiting for my go-ahead.
-- Setup done so far in the cloud session:
-  - Plugin install requested (not confirmed): Design, frontend-design, playwright. Confirm with the plugin list before relying on them.
-  - Connectors to connect on claude.ai: **Figma** (needed), **Vercel** (only at deploy time).
-  - Already connected: Canva, Google Drive, Docs, Sheets, Gmail.
-- Environment: I started in the Claude desktop app and cloud Claude Code (Stage 1). The switch to the VS Code terminal happens before **Phase 4**. See section 11.
+- Phases 0 to 3 are **done**. Phase 4 has not started.
+- Decisions (Suhaib, 2026-11-28): Office Meeting project INCLUDED at lowest prominence; phone number SHOWN publicly; phase-by-phase workflow; design direction **Notebook** (docs/DESIGN_DECISIONS.md) approved.
+- Figma (approved): https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul . Starter plan = 3 pages, so pages are 00 Foundations + Components, 01 Desktop + Responsive, 02 Explorations + Prototype.
+- Repo: https://github.com/SuhaibMalam/suhaib-portfolio (public). Verified content: docs/CONTENT_INVENTORY.md.
+- Both projects are plain JavaScript (not TypeScript). Do not list TypeScript as a skill until this portfolio is built.
+- Connectors: Figma connected. Vercel not connected (needed at Phase 11). Plugins (Design, frontend-design, playwright) not installed.
+- **Next: switch to the VS Code terminal (Stage 2) and start Phase 4.** See section 11.
 
 ## 13. Open questions to ask me first (one short message)
 1. Recipe Tracker repo and live demo link (status is already confirmed as completed, so do not ask about it).
