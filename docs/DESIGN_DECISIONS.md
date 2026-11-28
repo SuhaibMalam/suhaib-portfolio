@@ -1,6 +1,10 @@
 # DESIGN DECISIONS
 
-## Status: AWAITING SUHAIB'S CHOICE
+## Status: CHOSEN, round 2 direction 4 "Notebook" (Suhaib, 2026-11-28)
+
+Round 1 options (A to D) are superseded; see "Round 2" below for the chosen one. Phase 3 (Figma) builds Notebook.
+
+## (Round 1 status, superseded) AWAITING SUHAIB'S CHOICE
 
 Four directions are proposed below. My recommendation is B (Editorial Light), but nothing is chosen until Suhaib says so. Phase 3 (Figma) starts after the choice. The Figma file already exists (https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul) but is still empty.
 
