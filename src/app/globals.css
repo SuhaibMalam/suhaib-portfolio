@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/*
+ * Notebook design tokens (docs/DESIGN_DECISIONS.md, round 2, board 4).
+ * Values taken from the approved Notebook preview. Cross-check against the
+ * Figma variables (Primitives / Color / Spacing) when the MCP limit resets.
+ * Light only: the direction is a paper notebook, so there is no dark theme.
+ */
+@theme {
+  --color-paper: #f6f1e4;
+  --color-card: #fffdf6;
+  --color-ink: #2b2a33;
+  --color-ink-muted: #4b4958;
+  --color-pen: #2b4c9b;
+  --color-pen-dark: #16306e;
+  --color-marker: #f5d84a;
+  --color-tape: rgb(245 216 74 / 0.65);
+  --color-rule: rgb(43 76 155 / 0.12);
+  --color-line: rgb(43 42 51 / 0.18);
+
+  --shadow-print: 0 0 0 1px var(--color-line), 0 14px 24px -10px rgb(43 42 51 / 0.35);
+}
+
+/* Fonts are loaded by next/font in layout.tsx, which sets these variables on <html>. */
+@theme inline {
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-dm-serif);
+  --font-hand: var(--font-caveat);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  a {
+    color: var(--color-pen);
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    color: var(--color-pen-dark);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-pen);
+    outline-offset: 3px;
+  }
+}
+
+/* Ruled notebook paper: one faint blue line every 36px. */
+@utility ruled {
+  background-image: repeating-linear-gradient(transparent 0 35px, var(--color-rule) 35px 36px);
+}
+
+/* Marker highlight behind a phrase. */
+@utility highlight {
+  background: linear-gradient(transparent 58%, var(--color-marker) 58% 92%, transparent 92%);
+}

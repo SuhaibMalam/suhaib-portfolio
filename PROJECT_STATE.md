@@ -4,22 +4,25 @@
 - Office Meeting Management System: INCLUDE, lowest prominence, factual past project, no .NET branding in headings/skills.
 - Phone +91 9998875762: SHOW publicly.
 - Workflow: phase by phase, Suhaib reviews each phase.
-- Figma MCP: available (connector connected on claude.ai; verify with whoami in Phase 3).
+- Design direction: Notebook. Figma approved: https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul
 - Recipe Tracker local repo: C:\Users\Suhaib\Projects\recipie-tracker-next (confirmed by Suhaib).
 
 ## Completed
-- Phase 2 (design research): references measured, round 1 (rejected as generic) and round 2 layout directions; Suhaib chose **4. Notebook** (2026-11-28). Canvas: https://claude.ai/artifact/4NXHNnBiAyBPoyF9aAg8jM (private).
-- Phase 3 (Figma): https://www.figma.com/design/QLaL8kfpZbVnEnsI6yzoul . **Approved by Suhaib on 2026-11-28.** Starter plan allows only 3 pages, so the planned 6 pages are 3 pages with sections: `00 Foundations + Components` (Foundations, Components), `01 Desktop + Responsive` (Desktop 1440, Tablet 768, Mobile 390), `02 Explorations + Prototype`. Variables: Primitives (11), Color (11, aliased), Spacing (10). 14 text styles incl. responsive. Components: NavLink (State), Figure (Tilt), Tape, Note, ProjectInfo, ExperienceCard. Prototype: mobile menu open/close.
-- Phase 1 (content research): docs/CONTENT_INVENTORY.md written from real repos/demos; own screenshots copied to public/images/projects/. Awaiting Suhaib's review.
-- Phase 0: repo at C:\Users\Suhaib\Projects\suhaib-portfolio, CLAUDE.md, docs skeleton, Playwright installed.
+- Phase 4 (architecture), 2026-11-28, Stage 2 (VS Code terminal). **Awaiting Suhaib's review.**
+  - Next.js 16.4 + React 19.3 + TypeScript (strict) + Tailwind 4.3, scaffolded with create-next-app and merged into the repo (Playwright kept).
+  - Notebook tokens in `src/app/globals.css`; fonts via next/font; root metadata (title template, description, canonical, OG) in `src/app/layout.tsx`.
+  - Typed data: `src/data/{profile,projects,experience,skills}.ts` (education lives in experience.ts), verified facts only.
+  - `playwright.config.ts` (1440/768/390) + `tests/smoke.spec.ts`: 3 passed. Build, typecheck and lint passed. See docs/TESTING.md.
+  - Placeholder homepage only. Real sections are Phase 5.
+- Phase 3 (Figma) approved. Phase 2 Notebook chosen. Phase 1 content inventory. Phase 0 setup.
 
 ## Outstanding
-- Phase 1 open items: see section 8 of docs/CONTENT_INVENTORY.md (resume PDF, demo-account link, Accountibility-Pact, stale Recipe PROJECT_STATE).
-- GitHub repo created and pushed (public): https://github.com/SuhaibMalam/suhaib-portfolio
-- Figma approved. Known gaps to handle in later phases: swatch grid wraps 3-wide, no hover/focus designs beyond NavLink, links in Figma are styled text (no URLs), no Case-study page designs yet (Phase 6), contrast not measured, desktop-only hover/motion not prototyped.
-- Screenshots are placeholders for later: if Suhaib redesigns either project, re-capture and replace files in public/images/projects/ and the Figma image fills.
+- **Token cross-check:** tokens came from the approved Notebook preview, because the Figma MCP hit its Starter-plan call limit. Compare against the Figma variables (Primitives 11, Color 11, Spacing 10) when calls are available, or Suhaib can paste/export them. Spacing currently uses Tailwind's default scale.
+- Phase 1 open items: see section 8 of docs/CONTENT_INVENTORY.md (resume PDF still needed for the download link, demo-account link, Accountibility-Pact, stale Recipe PROJECT_STATE).
+- Screenshot alt text is generic (screen names only). Write proper alt text after viewing each image in Phase 5.
+- Figma gaps for later: hover/focus designs beyond NavLink, case-study page designs (Phase 6), contrast not measured.
 - Resume reminders: Recipe Tracker is completed; headline must not say ".NET Core".
 
 ## Next
-- READY TO SWITCH: open this folder in VS Code, run `claude`, say "Read CLAUDE.md and PROJECT_STATE.md and continue." Start Phase 4 (Next.js + TypeScript + Tailwind foundation, tokens from the Figma variables).
-- Switch to VS Code terminal only after design direction chosen AND Figma approved (before Phase 4).
+- Suhaib reviews Phase 4 (run `npm run dev`, open http://localhost:3000).
+- Then Phase 5: homepage sections (nav, hero, featured Recipe Tracker, selected projects, experience, skills, education, about, contact, footer), built from the Figma Desktop/Tablet/Mobile frames, compared with browser screenshots.

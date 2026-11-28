@@ -1,0 +1,26 @@
+import { expect, test } from "@playwright/test";
+
+test("home renders with Notebook fonts, metadata and no console errors", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+
+  await page.goto("/");
+
+  await expect(page).toHaveTitle("Suhaib Malam, Full-Stack JavaScript Developer");
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /full-stack JavaScript/);
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+
+  // The heading uses the serif token; next/font names the family "DM Serif Display".
+  const h1Font = await page.getByRole("heading", { level: 1 }).evaluate((el) => getComputedStyle(el).fontFamily);
+  expect(h1Font).toMatch(/DM Serif Display/i);
+
+  // Paper background token applied to body.
+  const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  expect(bg).toBe("rgb(246, 241, 228)");
+
+  // No horizontal scroll at any viewport.
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+  expect(overflow).toBe(false);
+
+  expect(errors).toEqual([]);
+});
