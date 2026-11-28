@@ -18,7 +18,8 @@
 
 ## Outstanding
 - **Token cross-check:** tokens came from the approved Notebook preview, because the Figma MCP hit its Starter-plan call limit. Compare against the Figma variables (Primitives 11, Color 11, Spacing 10) when calls are available, or Suhaib can paste/export them. Spacing currently uses Tailwind's default scale.
-- Phase 1 open items: see section 8 of docs/CONTENT_INVENTORY.md (resume PDF still needed for the download link, demo-account link, Accountibility-Pact, stale Recipe PROJECT_STATE).
+- Resume: no updated resume exists (Suhaib, 2026-11-28). Source is the old `library-remake/Suhaib_Malam_Resume.docx`. It cannot go on the site as-is (".NET Core" headline, Recipe Tracker "In Progress"). Plan for Phase 7: make a corrected copy (headline, Recipe status, .NET out of skills, nothing else changed), Suhaib approves it, then export it to `public/resume/`.
+- Phase 1 open items: see section 8 of docs/CONTENT_INVENTORY.md (demo-account link, Accountibility-Pact, stale Recipe PROJECT_STATE).
 - Screenshot alt text is generic (screen names only). Write proper alt text after viewing each image in Phase 5.
 - Figma gaps for later: hover/focus designs beyond NavLink, case-study page designs (Phase 6), contrast not measured.
 - Resume reminders: Recipe Tracker is completed; headline must not say ".NET Core".

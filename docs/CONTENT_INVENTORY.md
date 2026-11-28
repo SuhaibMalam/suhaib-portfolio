@@ -100,7 +100,7 @@ Checks: no .NET wording; "deployed" is true (both demos live). "Role-based acces
 
 ## 8. Open items for Suhaib
 
-1. Resume PDF: the only resume found (`library-remake/Suhaib_Malam_Resume.docx`) is the old one with the ".NET Core" headline. I did not publish it. Provide the updated resume, or approve me drafting a corrected one from section 4 of `CLAUDE.md`.
+1. Resume: **resolved 2026-11-28.** No updated resume exists; the old `.docx` is the source. A corrected copy (headline, Recipe status, no .NET) gets made in Phase 7 and approved by Suhaib before it is published.
 2. Confirm the Recipe Tracker "Try the demo" button is fine to link directly (it signs visitors into a shared demo account).
 3. Accountibility-Pact: include or ignore?
 4. Do you want the stale Recipe Tracker `PROJECT_STATE.md` fixed in that repo? I did not touch it.
